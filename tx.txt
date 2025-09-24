@@ -1,0 +1,9 @@
+1. Preprocessing: Build ppg_windows:
+
+python scripts/build_manifests.py \
+  --root "/Users/seunghwanchoi/Documents/Y4S1/FYP/Project Folder/data" \
+  --outdir "./artifacts/vv_small_manifests" \
+  --target_hz 60 \
+  --win_sec 5 \
+  --hop_sec 2.5 \
+  --require_bp
